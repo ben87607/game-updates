@@ -1,7 +1,7 @@
 {
-  "hotfix_version": 1,
-  "pack_url": "https://github.com/ben87607/game-updates/releases/download/ro-style-rpg-v0.4.0/hotfix-v1.pck",
-  "sha256": "9df3a0a8c9887bc3cfc7b0f187ddbce36b6abc32e7cd224be3caeef5dd3b5249",
-  "notes": "資源包 v1：驗證熱更新通道。",
-  "min_version_code": 4
+  "hotfix_version": 2,
+  "pack_url": "https://github.com/ben87607/game-updates/releases/download/ro-style-rpg-v0.5.0/hotfix-v2.pck",
+  "sha256": "974970c331b47a25f1a5a0dc99ab96d0abd6364f5185fe6c901cffe67ed500ff",
+  "notes": "資源包 v2：基本功修正通知。",
+  "min_version_code": 5
 }
