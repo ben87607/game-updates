@@ -1,6 +1,6 @@
 {
-  "version_code": 2,
-  "version_name": "0.2.0",
-  "apk_url": "https://github.com/ben87607/game-updates/releases/download/ro-style-rpg-v0.2.0/feiyang-adventure-v0.2.0.apk",
-  "notes": "v0.2.0 基本功大改：修復手機中文字體、柔和手繪畫風、八方向動畫、怪物專屬動作、介面與經驗平衡。存檔保留，覆蓋安裝。"
+  "version_code": 3,
+  "version_name": "0.3.0",
+  "apk_url": "https://github.com/ben87607/game-updates/releases/download/ro-style-rpg-v0.3.0/feiyang-adventure-v0.3.0.apk",
+  "notes": "v0.3.0：傳送陣切換地圖、全部人物怪物45幀、攻擊姿勢特效對齊、後腳消失修復。存檔保留，覆蓋安裝。"
 }
