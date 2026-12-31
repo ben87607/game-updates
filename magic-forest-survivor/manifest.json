@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.1.0/magic-forest-survivor-v0.1.0-windows.zip",
-  "sha256": "ce4b7dd1d742e4ba236e0d0471394cc55c2897f8cb4a953a5347a3aa39eb4e96",
-  "notes": "第一版：弓箭手、史萊姆、15分鐘通關與無限模式"
+  "version": "0.2.0",
+  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.1.0/magic-forest-survivor-v0.2.0-windows.zip",
+  "sha256": "fd8cc1bcb738672a9e2072e8547f109af6337e833261f90274cfefd4b316fcfb",
+  "notes": "v0.2.0：2.5D斜俯視、自動攻擊命中改善、人物大小固定、邊走邊射與倒退攻擊"
 }
