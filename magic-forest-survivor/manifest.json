@@ -1,7 +1,7 @@
 {
-  "version": "0.3.6",
-  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.3.6/magic-forest-survivor-v0.3.6-windows.zip",
-  "sha256": "d1b848f8ff9e63494cda3267e9fd316a74876b7086d5532987bca7fd207c6c87",
-  "size": 44821174,
-  "notes": "v0.3.6：人物素材整批重做，整身單圖層八方向邊走邊射，固定大小無接縫"
+  "version": "0.3.7",
+  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.3.7/magic-forest-survivor-v0.3.7-windows.zip",
+  "sha256": "cb8e2d957914b048629ecd6ffe95ab4a6231b22a3337a12d74f754c617c96470",
+  "size": 65091084,
+  "notes": "v0.3.7：完整拉弓動作＋協調走路，統一縮放大小固定"
 }
