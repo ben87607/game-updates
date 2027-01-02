@@ -1,7 +1,7 @@
 {
-  "version": "0.3.3",
-  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.3.3/magic-forest-survivor-v0.3.3-windows.zip",
-  "sha256": "f98c172d88cb0084356c362a8589ec8fe188080676b0fa5537398b631f8dab6e",
-  "size": 46787439,
-  "notes": "v0.3.3：只修人物，邊移動邊攻擊上下協調"
+  "version": "0.3.4",
+  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.3.4/magic-forest-survivor-v0.3.4-windows.zip",
+  "sha256": "524f708ea43902c2208adc663b8b89e1baca22f1ba8fb332e97b4b0496a76698",
+  "size": 46786853,
+  "notes": "v0.3.4：修人物邊移動邊攻擊殘影，上下圖層狀態互斥單一輪廓"
 }
