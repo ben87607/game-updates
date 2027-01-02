@@ -1,6 +1,7 @@
 {
-  "version": "0.2.0",
-  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.2.0/magic-forest-survivor-v0.2.0-windows.zip",
-  "sha256": "fd8cc1bcb738672a9e2072e8547f109af6337e833261f90274cfefd4b316fcfb",
-  "notes": "v0.2.0：2.5D斜俯視、自動攻擊命中改善、人物大小固定、邊走邊射與倒退攻擊"
+  "version": "0.2.1",
+  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.2.1/magic-forest-survivor-v0.2.1-windows.zip",
+  "sha256": "9755b9c29d93b3fb7f410aeb1d436a6149eb6cb93008ecbc82632c088482f96a",
+  "size": 44714844,
+  "notes": "v0.2.1：弓箭手骨骼動作（走路交替、拉弓連續、邊走邊射/倒退）、更新器修復（curl下載、失敗重試、每次開啟重新檢查）。舊版下載器無法自我修復，本版需手動下載一次，之後自動更新"
 }
