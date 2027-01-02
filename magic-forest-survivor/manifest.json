@@ -1,7 +1,7 @@
 {
-  "version": "0.3.2",
-  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.3.2/magic-forest-survivor-v0.3.2-windows.zip",
-  "sha256": "68047bdf9a2dcf76cc0802fccf64b2d956da4e6dbda333b86cd4ff692c892613",
-  "size": 44307327,
-  "notes": "v0.3.2：只修人物，邊移動邊攻擊上下半身分層改良，斗篷蓋腰接縫，步頻同步，攻擊降速"
+  "version": "0.3.3",
+  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.3.3/magic-forest-survivor-v0.3.3-windows.zip",
+  "sha256": "f98c172d88cb0084356c362a8589ec8fe188080676b0fa5537398b631f8dab6e",
+  "size": 46787439,
+  "notes": "v0.3.3：只修人物，邊移動邊攻擊上下協調"
 }
