@@ -1,7 +1,7 @@
 {
   "version": "0.3.0",
   "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.3.0/magic-forest-survivor-v0.3.0-windows.zip",
-  "sha256": "e4042688ba00d787fa1bf31760e951eae81e3185626c3502053e21d4ec7f4bf0",
-  "size": 42025129,
+  "sha256": "920664915f2b4ef1386abcfccaae01f49ee387b2e45704fed2940dc021beb146",
+  "size": 42025576,
   "notes": "v0.3.0：全遊戲像素風，弓箭手八方向逐幀動作，樹木背景不裁切，UI像素風美化"
 }
