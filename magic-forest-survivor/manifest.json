@@ -1,7 +1,7 @@
 {
-  "version": "0.3.1",
-  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.3.1/magic-forest-survivor-v0.3.1-windows.zip",
-  "sha256": "622672ce2de8778e260d86a75116029e42ebc709dd4021d96c51a4c3fba4ab09",
-  "size": 42030111,
-  "notes": "v0.3.1：攻擊下半身修復、人物縮小、地板邊緣補滿、技能圖示、中文路徑自動更新（舊版請手動下載一次）"
+  "version": "0.3.2",
+  "url": "https://github.com/ben87607/game-updates/releases/download/magic-forest-survivor-v0.3.2/magic-forest-survivor-v0.3.2-windows.zip",
+  "sha256": "68047bdf9a2dcf76cc0802fccf64b2d956da4e6dbda333b86cd4ff692c892613",
+  "size": 44307327,
+  "notes": "v0.3.2：只修人物，邊移動邊攻擊上下半身分層改良，斗篷蓋腰接縫，步頻同步，攻擊降速"
 }
